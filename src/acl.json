@@ -1,0 +1,29 @@
+{
+  "luci-app-telefonia-voip": {
+    "description": "Gestione centralino Telefonia VoIP",
+    "read": {
+      "ubus": {
+        "luci.telefoniavoip": [
+          "config",
+          "status",
+          "cellstatus",
+          "cdr",
+          "archive_list",
+          "archive_read",
+          "archive_policy",
+          "archive_preview"
+        ]
+      }
+    },
+    "write": {
+      "ubus": {
+        "luci.telefoniavoip": [
+          "save",
+          "sync",
+          "archive_save",
+          "archive_cleanup"
+        ]
+      }
+    }
+  }
+}

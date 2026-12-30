@@ -1,0 +1,2 @@
+# Audio gateway di riferimento
+Copia dello script audio-gateway.py fornito dal proprietario per RM502Q-GL (PCM mono 16 kHz, dispositivo hw:RM502QGL,0, TCP 127.0.0.1:9020). Il router esistente usa già questo servizio. Non installare una seconda istanza. Per un nuovo router predisporre Python 3, ALSA, aplay/arecord e il modulo USB audio; verificare la scheda prima di lanciare lo script. Usare un servizio procd separato; nessun avvio automatico da questo bundle. Il relay DTMF opzionale del controller è su 9021 e non modifica il file di riferimento.

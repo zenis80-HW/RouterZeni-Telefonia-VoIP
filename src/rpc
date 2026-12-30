@@ -1,0 +1,9 @@
+#!/bin/sh
+case "$1" in
+list) printf '%s\n' '{"config":{},"status":{},"save":{"revision":"String","payload":"String"},"sync":{},"cellstatus":{},"cdr":{},"archive_list":{"start":"String","end":"String","direction":"String","query":"String","page":"Integer"},"archive_read":{"day":"String","direction":"String","name":"String","stamp":"String","offset":"Integer"},"archive_policy":{},"archive_save":{"users":"String","retention_days":"Integer","apply_access":"Boolean"},"archive_preview":{"retention_days":"Integer"},"archive_cleanup":{}}';;
+call)
+  case "$2" in
+  config|status|save|sync|cellstatus|cdr|archive_list|archive_read|archive_policy|archive_save|archive_preview|archive_cleanup) exec /usr/bin/python3 /opt/quectel-voice/voip/backend.py call "$2";;
+  *) echo '{"error":"Metodo non valido"}';;
+  esac;;
+esac

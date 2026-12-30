@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+release/
+active.json
+migration.json
+pending.json
+job.json
+*.wav
+*.log
+*.key
+*.pem
+backup-*/
+*.tar.gz
+*.zip
